@@ -1,0 +1,17 @@
+tensorflow>=2.12
+pandas
+numpy
+scikit-learn
+matplotlib
+joblib
+streamlit
+fastapi
+uvicorn
+keras
+notebook
+langchain
+openai
+tqdm
+python-dotenv
+requests
+langchain-community
