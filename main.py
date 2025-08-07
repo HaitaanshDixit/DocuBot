@@ -6,7 +6,6 @@ from pathlib import Path
 
 app = FastAPI()
 
-# Load vectorstore at startup (persistent FAISS)
 vectorstore = load_vectorstore()
 
 @app.post("/upload/")
