@@ -11,7 +11,6 @@ class RAGPipeline:
         # Initialize LLM and embedding model
         self.llm = ChatGroq(
             model_name="llama3-8b-8192",  # or "mixtral-8x7b-32768"
-            #groq_api_key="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"
         )
 
         self.embeddings = HuggingFaceEmbeddings(
